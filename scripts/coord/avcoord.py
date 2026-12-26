@@ -3421,7 +3421,7 @@ _INSTALL_HISTORY = "AGENTVAULT_INSTALL_HISTORY"
 _INSTALL_PENDING = "AGENTVAULT_INSTALL_PENDING.json"
 _INSTALL_CACHE_NAMES = {"__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache", ".git"}
 _INSTALL_USER_PREFIXES = ("MemoryBank/", "EpisodicTracker/", "OpenViking/", "GraphRAG/",
-                          "VectorRAG/", "docs/", "reports/", "aeap/policies/")
+                          "VectorRAG/", "research/", "docs/", "reports/", "aeap/policies/")
 
 
 def _install_rel(value: str) -> str:
